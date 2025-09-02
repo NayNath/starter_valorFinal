@@ -4,18 +4,14 @@ $valorFim = filter_input(INPUT_GET,"valorFim", FILTER_VALIDATE_INT);
 $passos = filter_input(INPUT_GET,"passos", FILTER_VALIDATE_INT);
 $mensagem = "";
 
-for($i = $start; $i <= $valorFim; $i+=$passos){
-    if($i == $start){
-        $mensagem .= "<li>". $i. " => INÍCIO</li>";
-    }
-    if($i + $passos> $valorFim){
-        $mensagem .= "<li>". $i. " => FIM</li>";
-    }else{
+$i = $start;
+$mensagem .= "<li>". $i. " => INÍCIO</li>";
+
+for($i = $start+$passos; $i <= $valorFim-$passos; $i+=$passos){
         $mensagem .= "<li>".$i."</li>";
-    }
-    
 }
 
+$mensagem .= "<li>". $i. " => FIM</li>";
 
 ?>
 <!DOCTYPE html>
