@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="fluxograma_start"/>
+        <attribute name="authors" value="nathaly.llcunha"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-01 05:07:51 "/>
+        <attribute name="created" value="bmF0aGFseS5sbGN1bmhhO1NBTjA2NzQzOTFXMTEtMTsyMDI1LTA5LTAxOyIwNTowMTo1MSAiOzM1OTk="/>
+        <attribute name="edited" value="bmF0aGFseS5sbGN1bmhhO1NBTjA2NzQzOTFXMTEtMTsyMDI1LTA5LTAxOyIwNTowNzo1MSAiOzE7MzcxMw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="starter, valorFinal, passo, i" type="Integer" array="False" size=""/>
+            <output expression="&quot;Insira um valor para o starter&quot;" newline="True"/>
+            <input variable="starter"/>
+            <output expression="&quot;Insira um valor para O Final&quot;" newline="True"/>
+            <input variable="valorFinal"/>
+            <output expression="&quot;Insira o valor de quantos passos voc&#234; deseja dar&quot;" newline="True"/>
+            <input variable="passo"/>
+            <for variable="i" start="starter" end="valorFinal" direction="inc" step="passo">
+                <output expression="i" newline="True"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>
